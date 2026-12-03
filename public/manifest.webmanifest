@@ -1,0 +1,14 @@
+{
+  "name": "nuvia — room for every feeling",
+  "short_name": "nuvia",
+  "description": "A playful, private space for emotional wellness and self-reflection.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbfaff",
+  "theme_color": "#f8f6ff",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
